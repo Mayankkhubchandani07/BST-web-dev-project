@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10172a" />
+    <meta name="description" content="MentorMesh connects students with mentors and peer learning communities." />
+    <title>MentorMesh — Learn Together. Grow Further.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="app-shell">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a class="brand" href="#" aria-label="MentorMesh home">
+                <span class="brand-mark">M</span>
+                <span>mentor<span class="brand-light">mesh</span></span>
+            </a>
+
+            <div class="workspace-label">WORKSPACE</div>
+
+            <nav class="nav">
+                <button class="nav-link active" data-page="overview">
+                    <span>▦</span> Overview
+                </button>
+
+                <button class="nav-link" data-page="mentors">
+                    <span>♧</span> Find a mentor
+                    <i class="nav-count">12</i>
+                </button>
+
+                <button class="nav-link" data-page="circles">
+                    <span>◉</span> Learning circles
+                </button>
+
+                <button class="nav-link" data-page="sessions">
+                    <span>▣</span> My sessions
+                </button>
+
+                <button class="nav-link" data-page="community">
+                    <span>✳</span> Community
+                </button>
+            </nav>
+
+            <div class="workspace-label second-label">PERSONAL</div>
+
+            <nav class="nav">
+                <button class="nav-link" data-page="skills">
+                    <span>◇</span> Skill exchange
+                </button>
+
+                <button class="nav-link" data-page="profile">
+                    <span>◎</span> My profile
+                </button>
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="help-card">
+                    <div class="help-icon">✦</div>
+                    <b>Learning is better together.</b>
+                    <p>Small steps, shared progress, bigger outcomes.</p>
+                    <button id="exploreHelp">
+                        Explore the platform ↗
+                    </button>
+                </div>
+
+                <div class="user-mini">
+                    <img class="avatar-photo sidebar-photo" src="assets/mayank-profile.webp" alt="Mayank profile photo">
+
+                    <div>
+                        <b>Mayank K.</b>
+                        <small>Student account</small>
+                    </div>
+
+                    <span class="more">···</span>
+                </div>
+
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main">
+
+            <!-- TOP NAVIGATION -->
+            <header class="topbar">
+
+                <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">
+                    ☰
+                </button>
+
+                <div class="crumb">
+                    <span>Workspace</span>
+                    <b>/</b>
+                    <strong id="pageCrumb">Overview</strong>
+                </div>
+
+                <div class="top-actions">
+
+                    <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme"
+                        title="Switch light and dark mode">
+                        <span id="themeIcon">☾</span>
+                        <span class="theme-label">Dark mode</span>
+                    </button>
+
+                    <button class="icon-btn" id="notificationBtn" aria-label="Notifications">
+                        ♧<i></i>
+                    </button>
+
+                    <img class="avatar-photo top-photo" src="assets/mayank-profile.webp" alt="Mayank profile photo">
+
+                </div>
+            </header>
+
+            <!-- OVERVIEW PAGE -->
+            <section class="page active-page" id="overviewPage">
+
+                <div class="welcome-row">
+
+                    <div>
+                        <div class="eyebrow">
+                            TUESDAY, DECEMBER 30, 2026
+                        </div>
+
+                        <h1>
+                            Good evening, Mayank
+                            <span class="wave">✦</span>
+                        </h1>
+
+                        <p class="subheading">
+                            Your next breakthrough could start with one conversation.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn" data-go="mentors">
+                        ＋ Find your mentor
+                    </button>
+
+                </div>
+
+                <!-- HERO SECTION -->
+                <div class="hero">
+
+                    <div class="hero-copy">
+
+                        <span class="hero-tag">
+                            <span class="live-dot"></span>
+                            YOUR LEARNING JOURNEY
+                        </span>
+
+                        <h2>
+                            Great things happen<br>
+                            when we <em>learn together.</em>
+                        </h2>
+
+                        <p>
+                            Connect with people who have been where you are —
+                            and help others get where you’ve been.
+                        </p>
+
+                        <button class="hero-btn" data-go="circles">
+                            Explore learning circles <span>→</span>
+                        </button>
+
+                    </div>
+
+                    <div class="hero-art">
+
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="orbit orbit-three"></div>
+
+                        <div class="art-core">
+                            M<span>✦</span>
+                        </div>
+
+                        <div class="float-card float-top">
+                            <span class="mini-icon purple">✦</span>
+
+                            <div>
+                                <b>Shared knowledge</b>
+                                <small>Multiplies growth</small>
+                            </div>
+                        </div>
+
+                        <div class="float-card float-bottom">
+
+                            <div class="tiny-avatars">
+                                <i>AR</i>
+                                <i>SK</i>
+                                <i>PD</i>
+                            </div>
+
+                            <div>
+                                <b>2,400+ learners</b>
+                                <small>growing together</small>
+                            </div>
+
+                        </div>
+
+                        <div class="spark s1">✧</div>
+                        <div class="spark s2">✦</div>
+
+                    </div>
+                </div>
+
+                <!-- LEARNING STATISTICS -->
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Your learning snapshot</h2>
+                        <p>A little progress every day adds up.</p>
+                    </div>
+
+                    <span class="muted-pill">THIS MONTH</span>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Learning hours</span>
+                            <span class="stat-icon lavender">◷</span>
+                        </div>
+
+                        <strong id="hoursStat">
+                            18.5 <small>hrs</small>
+                        </strong>
+
+                        <div class="stat-foot">
+                            <span class="positive">↗ 12%</span>
+                            vs. last month
+                        </div>
+
+                        <div class="mini-bars">
+                            <i style="height:35%"></i>
+                            <i style="height:52%"></i>
+                            <i style="height:42%"></i>
+                            <i style="height:68%"></i>
+                            <i style="height:56%"></i>
+                            <i style="height:85%"></i>
+                            <i style="height:100%"></i>
+                        </div>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Sessions completed</span>
+                            <span class="stat-icon peach">▣</span>
+                        </div>
+
+                        <strong id="sessionsStat">08</strong>
+
+                        <div class="stat-foot">
+                            <span class="positive">↗ 2 new</span>
+                            this month
+                        </div>
+
+                        <div class="stat-line">
+                            <span style="width:68%"></span>
+                        </div>
+
+                        <small class="progress-caption">
+                            8 of 12 monthly goal
+                        </small>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Learning connections</span>
+                            <span class="stat-icon mint">♧</span>
+                        </div>
+
+                        <strong id="connectionsStat">14</strong>
+
+                        <div class="stat-foot">
+                            <span class="positive">↗ 4 new</span>
+                            connections
+                        </div>
+
+                        <div class="connection-stack">
+                            <i>AR</i>
+                            <i>SK</i>
+                            <i>PD</i>
+                            <i>+11</i>
+                        </div>
+
+                    </article>
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Community impact</span>
+                            <span class="stat-icon blue">✳</span>
+                        </div>
+
+                        <strong>
+                            Top 15<small>%</small>
+                        </strong>
+
+                        <div class="stat-foot">
+                            You are an active contributor
+                        </div>
+
+                        <div class="impact-track">
+                            <span></span>
+                        </div>
+
+                        <small class="progress-caption">
+                            Keep sharing what you know!
+                        </small>
+
+                    </article>
+
+                </div>
+
+                <!-- UPCOMING SESSIONS AND GOAL -->
+                <div class="content-grid">
+
+                    <section class="panel upcoming-panel">
+
+                        <div class="panel-heading">
+
+                            <div>
+                                <h3>Upcoming sessions</h3>
+                                <p>Make time for your next step.</p>
+                            </div>
+
+                            <button class="text-btn" data-go="sessions">
+                                View all →
+                            </button>
+
+                        </div>
+
+                        <div id="upcomingList" class="session-list"></div>
+
+                    </section>
+
+                    <section class="panel goal-panel">
+
+                        <div class="panel-heading">
+
+                            <div>
+                                <h3>Weekly learning goal</h3>
+                                <p>Consistency beats intensity.</p>
+                            </div>
+
+                            <span class="goal-symbol">◎</span>
+
+                        </div>
+
+                        <div class="goal-number">
+                            <strong id="goalHours">4.5</strong>
+                            <span>/ 6 hours</span>
+                        </div>
+
+                        <div class="goal-track">
+                            <span id="goalFill"></span>
+                        </div>
+
+                        <div class="goal-bottom">
+                            <span>
+                                <i class="legend-dot"></i>
+                                75% completed
+                            </span>
+
+                            <b>1.5 hrs to go</b>
+                        </div>
+
+                        <div class="quote">
+                            “The beautiful thing about learning is that nobody can take it away from you.”
+                            <small>— B.B. King</small>
+                        </div>
+
+                    </section>
+
+                </div>
+
+                <!-- RECOMMENDATIONS -->
+                <div class="section-heading recommendation-heading">
+
+                    <div>
+                        <h2>Recommended for you</h2>
+                        <p>People and communities aligned with your goals.</p>
+                    </div>
+
+                    <button class="text-btn" data-go="mentors">
+                        See all recommendations →
+                    </button>
+
+                </div>
+
+                <div class="recommend-grid" id="recommendedMentors"></div>
+
+            </section>
+
+            <!-- MENTORS PAGE -->
+            <section class="page" id="mentorsPage">
+
+                <div class="page-title-row">
+
+                    <div>
+                        <div class="eyebrow">MAKE YOUR NEXT CONNECTION</div>
+                        <h1>Find your mentor</h1>
+
+                        <p class="subheading">
+                            Learn from experience. Find guidance that moves you forward.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn" id="becomeMentor">
+                        ＋ Become a mentor
+                    </button>
+
+                </div>
+
+                <div class="filter-bar">
+
+                    <label class="search-box">
+                        ⌕
+                        <input id="mentorSearch" placeholder="Search by name, skill or subject..." />
+                    </label>
+
+                    <select id="mentorSubject">
+                        <option value="all">All subjects</option>
+                        <option>Artificial Intelligence</option>
+                        <option>Web Development</option>
+                        <option>Data Structures</option>
+                        <option>Career Guidance</option>
+                        <option>Design</option>
+                    </select>
+
+                    <select id="mentorLevel">
+                        <option value="all">All experience levels</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                        <option>Expert</option>
+                    </select>
+
+                </div>
+
+                <div class="mentor-grid" id="mentorGrid"></div>
+
+            </section>
+
+            <!-- LEARNING CIRCLES -->
+            <section class="page" id="circlesPage">
+
+                <div class="page-title-row">
+
+                    <div>
+                        <div class="eyebrow">BETTER TOGETHER</div>
+                        <h1>Learning circles</h1>
+
+                        <p class="subheading">
+                            Small groups. Shared goals. Real progress.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn" id="createCircle">
+                        ＋ Create a circle
+                    </button>
+
+                </div>
+
+                <div class="circle-banner">
+
+                    <div>
+                        <span class="hero-tag">COMMUNITY LEARNING</span>
+
+                        <h2>
+                            Find your people.<br>
+                            <em>Build your momentum.</em>
+                        </h2>
+
+                        <p>
+                            Join a focused group, exchange ideas and stay accountable.
+                        </p>
+                    </div>
+
+                    <div class="circle-banner-art">
+                        ◉<span>✦</span><i>↗</i>
+                    </div>
+
+                </div>
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Explore circles</h2>
+                        <p>Join a group that matches your curiosity.</p>
+                    </div>
+
+                    <span class="muted-pill">6 COMMUNITIES</span>
+
+                </div>
+
+                <div class="circle-grid" id="circleGrid"></div>
+
+            </section>
+
+            <!-- SESSIONS PAGE -->
+            <section class="page" id="sessionsPage">
+
+                <div class="page-title-row">
+
+                    <div>
+                        <div class="eyebrow">YOUR LEARNING CALENDAR</div>
+                        <h1>My sessions</h1>
+
+                        <p class="subheading">
+                            Keep every learning commitment in one place.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn" data-go="mentors">
+                        ＋ Book a session
+                    </button>
+
+                </div>
+
+                <div class="session-tabs">
+
+                    <button class="tab active" data-filter="upcoming">
+                        Upcoming
+                    </button>
+
+                    <button class="tab" data-filter="completed">
+                        Completed
+                    </button>
+
+                    <button class="tab" data-filter="all">
+                        All sessions
+                    </button>
+
+                </div>
+
+                <div class="panel full-panel">
+                    <div id="allSessionsList" class="session-list"></div>
+                </div>
+
+            </section>
+
+            <!-- COMMUNITY PAGE -->
+            <section class="page" id="communityPage">
+
+                <div class="page-title-row">
+
+                    <div>
+                        <div class="eyebrow">SHARE. ASK. GROW.</div>
+                        <h1>Community hub</h1>
+
+                        <p class="subheading">
+                            A space for questions, ideas and wins — big or small.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn" id="newPost">
+                        ＋ Create a post
+                    </button>
+
+                </div>
+
+                <div class="community-layout">
+
+                    <div>
+
+                        <div class="composer panel">
+
+                            <div class="avatar avatar-me">MK</div>
+
+                            <button id="composerOpen">
+                                Share something you learned with the community...
+                            </button>
+
+                        </div>
+
+                        <div id="feed"></div>
+
+                    </div>
+
+                    <aside class="panel community-aside">
+
+                        <h3>Community guidelines</h3>
+
+                        <div class="guideline">
+                            <span>01</span>
+                            <div>
+                                <b>Be respectful</b>
+                                <p>Make room for different perspectives.</p>
+                            </div>
+                        </div>
+
+                        <div class="guideline">
+                            <span>02</span>
+                            <div>
+                                <b>Stay curious</b>
+                                <p>Ask thoughtful questions and share openly.</p>
+                            </div>
+                        </div>
+
+                        <div class="guideline">
+                            <span>03</span>
+                            <div>
+                                <b>Give credit</b>
+                                <p>Acknowledge sources and contributions.</p>
+                            </div>
+                        </div>
+
+                        <div class="trending">
+
+                            <h4>Trending topics</h4>
+
+                            <span>#MachineLearning</span>
+                            <span>#DSAWithFriends</span>
+                            <span>#CareerGrowth</span>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </section>
+
+            <!-- SKILL EXCHANGE PAGE -->
+            <section class="page" id="skillsPage">
+
+                <div class="page-title-row">
+
+                    <div>
+                        <div class="eyebrow">
+                            GIVE WHAT YOU KNOW. GAIN WHAT YOU NEED.
+                        </div>
+
+                        <h1>Skill exchange</h1>
+
+                        <p class="subheading">
+                            Everyone has something to teach — and something to learn.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn" id="offerSkill">
+                        ＋ Offer a skill
+                    </button>
+
+                </div>
+
+                <div class="exchange-intro">
+
+                    <div>
+                        <h2>Knowledge is a two-way street.</h2>
+
+                        <p>
+                            Trade your strengths for a chance to learn something new.
+                            No money, just mutual growth.
+                        </p>
+                    </div>
+
+                    <div class="exchange-arrows">↗ ⇄ ↙</div>
+
+                </div>
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>People open to exchange</h2>
+                        <p>Find a skill match and start a conversation.</p>
+                    </div>
+
+                </div>
+
+                <div class="skill-grid" id="skillGrid"></div>
+
+            </section>
+
+            <!-- PROFILE PAGE -->
+            <section class="page" id="profilePage">
+
+                <div class="page-title-row">
+
+                    <div>
+                        <div class="eyebrow">YOUR LEARNING IDENTITY</div>
+                        <h1>My profile</h1>
+
+                        <p class="subheading">
+                            Show the community what you are learning and what you can share.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn" id="editProfile">
+                        Edit profile
+                    </button>
+
+                </div>
+
+                <div class="profile-layout">
+
+                    <section class="panel profile-main">
+
+                        <div class="profile-cover"></div>
+
+                        <img class="profile-avatar profile-photo" src="assets/mayank-profile.webp"
+                            alt="Mayank Khubchandani profile photo">
+
+                        <h2 id="profileName">Mayank Khubchandani</h2>
+
+                        <p class="profile-role">
+                            AI/ML Student · First-year undergraduate
+                        </p>
+
+                        <p class="profile-bio" id="profileBio">
+                            Curious learner exploring artificial intelligence,
+                            programming and building useful products.
+                            Always happy to collaborate and exchange knowledge.
+                        </p>
+
+                        <div class="profile-tags">
+                            <span>Artificial Intelligence</span>
+                            <span>Java</span>
+                            <span>Problem Solving</span>
+                            <span>Web Development</span>
+                        </div>
+
+                        <div class="profile-divider"></div>
+
+                        <h3>Learning interests</h3>
+
+                        <p class="muted">
+                            Machine Learning · Data Structures · Product Building · Communication
+                        </p>
+
+                    </section>
+
+                    <section class="panel profile-side">
+
+                        <h3>Learning activity</h3>
+
+                        <div class="profile-stat">
+                            <b>18.5 hrs</b>
+                            <span>Learning time</span>
+                        </div>
+
+                        <div class="profile-stat">
+                            <b>8</b>
+                            <span>Sessions completed</span>
+                        </div>
+
+                        <div class="profile-stat">
+                            <b>14</b>
+                            <span>Connections made</span>
+                        </div>
+
+                        <div class="profile-divider"></div>
+
+                        <h3>Availability</h3>
+
+                        <p class="muted">
+                            Open to peer learning and mentorship sessions.
+                        </p>
+
+                        <span class="available">
+                            <i></i> Available to connect
+                        </span>
+
+                    </section>
+
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <span>© 2026 MentorMesh</span>
+                <span>Built for students, powered by shared knowledge.</span>
+                <span>Privacy · Community guidelines</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- NOTIFICATION -->
+    <div class="toast" id="toast" role="status"></div>
+
+    <!-- MODAL -->
+    <div class="modal-backdrop" id="modalBackdrop">
+
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+            <button class="modal-close" id="modalClose" aria-label="Close">
+                ×
+            </button>
+
+            <div class="eyebrow">MENTORMESH</div>
+
+            <h2 id="modalTitle">Let's make it happen</h2>
+
+            <div id="modalBody"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
